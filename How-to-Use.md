@@ -1,0 +1,1 @@
+The initial javascript implementation of sqrm will be available soon.
