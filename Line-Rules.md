@@ -1,17 +1,6 @@
 In sqrm the first character of a line (after the indenting - more on that latter) can give the line special meaning. The special characters: #, =, *, | and < change the meaning of the line. If the line doesn't start with one of these characters then it is just treated as a paragraph.
 
-### = Headings
-
-Starting a line with any number of ='s makes the line a heading, the number of ='s specifies the heading level (6 or more creates a level 6 heading).
-
-So:
-
-     = Heading
-
-creates:
-
-     <h1>Heading</h1>
-
+### = 
 ### * Lists
 
 Starting a line with an * creates a list, the number of *'s specifies the nesting level. Lists are always numbered (you'll have to use css to make a numbered list an dot point list).
