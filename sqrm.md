@@ -1,5 +1,3 @@
-# sqrm
-
 sqrm (pronounced squirm) is markdown, but re-imagined from a clean sheet. There are two main differences between sqrm and markdown:
 
 1. indenting is important -- sqrm supports nesting html divs; and
