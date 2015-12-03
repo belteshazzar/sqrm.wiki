@@ -7,5 +7,5 @@ sqrm (pronounced squirm) is markdown, but re-imagined from a clean sheet. There 
 
 The following pages provide more info:
 
-1. [Inline Formatting](https://github.com/belteshazzar/sqrm/wiki/Inline-Formatting)
+1. [Inline Formatting](https://github.com/belteshazzar/sqrm/wiki/Inline-Text-Formatting)
 2. [Line Rules](https://github.com/belteshazzar/sqrm/wiki/Line-Rules)
