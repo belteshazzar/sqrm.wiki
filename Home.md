@@ -5,28 +5,7 @@ sqrm (pronounced squirm) is markdown, but re-imagined from a clean sheet. There 
 1. indenting is important -- sqrm supports nesting html divs; and
 2. hashtags -- sqrm uses hashtags like your use on twitter, they are fundamental to server side and client side processing.
 
-## Inline Text Formatting
 
-sqrm lets you format text by using two or more consecutive special characters to start or end inline formatting:
-
-1. The number of characters that you start and end formatting with doesn't have to match, as long as its more than 2
-2. If you don't match opening and closing formatting don't worry
-3. All formatting is closed automatically at the end of the line. 
-
- style            |  tag                   | html output
-------------------|------------------------| ----------------------------
-bold              | `!! bold !!`           | `<b>bold</b>`
-italic            | `~~ italic ~~`         | `<i>italic</i>`
-underline         | `__ underline __`      | `<u>underline</u>`
-strike through    | `-- strike through --` | `<del>strike through</del>`
-super script      | `^^ super script ^^`   | `<sup>super script</sup>`
-monospace or code | \`\`  code \`\`        |  `<code>code</code>`
-
-All formatting can be nested like you would expect, to create bold italic text : `!!!~~ bold and italic ~~~~!!!!` creates `<b><i>bold and italic<i><b>`
-
-#### links
-
-Links are created by using square brackets. so `[this is a link]` becomes `<a href="this is a link">this is a link</a>`. but you might see the problem, so you can specify the link and link text separately, `[www.google.com|click here for google]` becomes `<a href="www.google.com">click here for google</a>`.
 
 ## Line Rules
 
